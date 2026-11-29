@@ -199,6 +199,22 @@
       "base": "hm08",
       "type": "clothes",
       "size": 138.0
+    },
+    "hm08-jewelery_pack_CC0.zip": {
+      "descr": "Makehuman legacy Jewellery Pack V1 CC0 version updated to PBR and checked for errors and missing items",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-jewelery_pack_CC0.zip",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/cc0jewellery_demo.png",
+      "base": "hm08",
+      "type": "clothes",
+      "size": 9.55
+    },
+    "hm08-CC0_Footwear_pk1.zip": {
+      "descr": "Makehuman legacy Shoe CC0 pack 1 updated to PBR and checked over for errors and missing items",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-CC0_Footwear_pk1.zip",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/cc0_shoe_demo.png",
+      "base": "hm08",
+      "type": "clothes",
+      "size": 116.0
     }
   }
 }
