@@ -25,3 +25,7 @@ A repository of Makehuman Community and official Assets. This shall serve as a l
 - Legacy Targets pack 1-Fantasy CC0
 - Legacy Shoe pack 1 CC0
 - Legacy Glasses pack 1 CC0
+- hm08-Anatomical Skin Pack 1 CC0 updated to pbr and checked for errors
+- hm08 Glasses pack 1 CC0 updated to PBR and checked for missing items and errors.
+- hm08 CC0 Footwear Pack 1- updated to PBR and checked for errors and missing items.
+- hm08 CC0 Jewellery Pack 1- updated to PBR and checked for errors and missing items.
