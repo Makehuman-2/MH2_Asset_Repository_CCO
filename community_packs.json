@@ -223,6 +223,14 @@
       "base": "hm08",
       "type": ["eyelashes","teeth","nails","eyebrows"],   
       "size": 49.3
+    },
+    "hm08-pinup_erotica_pole_poses_CC0.zip": {
+      "descr": "A bundle of erotic, pinup and pole dancing poses upgraded and fxed",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-pinup_erotica_pole_poses_CC0.zip",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/erotic_poses_demo.png",
+      "base": "hm08",
+      "type": "poses",   
+      "size": 0.4
     }
   }
 }
