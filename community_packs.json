@@ -231,6 +231,14 @@
       "base": "hm08",
       "type": "poses",   
       "size": 0.4
+    },
+    "legacy-bth_football_kit_CC0.zip": {
+      "descr": "Legacy Football kit by bth-Please note this set is incomplete and lacks materialsand thumbnails",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/legacy-bth_football_kit_CC0.zip",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/caution_broken.png",
+      "base": "hm08",
+      "type": "clothes",
+      "size": 0.21
     }
   }
 }
