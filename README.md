@@ -30,3 +30,8 @@ A repository of Makehuman Community and official Assets. This shall serve as a l
 - hm08 CC0 Footwear Pack 1- updated to PBR and checked for errors and missing items.
 - hm08 CC0 Jewellery Pack 1- updated to PBR and checked for errors and missing items.
 - hm08 Mindfront CC0 body pack updated to PBR and checked for errors and missing items.
+- legacy Fantasy Eye Pack CC0
+- legacy realistic Eye Pack CC0
+- legacy Industry Standard Poses CC0
+- The Cat Eye collection CC0
+- legacy bth football set CC0
