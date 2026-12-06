@@ -233,12 +233,44 @@
       "size": 0.4
     },
     "legacy-bth_football_kit_CC0.zip": {
-      "descr": "Legacy Football kit by bth-Please note this set is incomplete and lacks materialsand thumbnails",
+      "descr": "Legacy Football kit by bth-Please note this set is incomplete and lacks materials and thumbnails",
       "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/legacy-bth_football_kit_CC0.zip",
       "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/caution_broken.png",
       "base": "hm08",
       "type": "clothes",
       "size": 0.21
+    },
+    "legacy-industry_standard_poses_CC0.zip": {
+      "descr": "legacy version Industry standard poses such as a and t pose",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/legacy-industry_standard_poses_CC0.zip",
+      "base": "hm08",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/industry_poses_demo.png",
+      "type": "poses",
+      "size": 0.17
+    },
+    "legacy-cat_eyes_collection.zip": {
+      "descr": "Legacy Cat eye materials for makehuman software models",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/legacy-cat_eyes_collection.zip",
+      "base": "hm08",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/cat_eyes_demo.png",
+      "type": "eyes",
+      "size": 24.2
+    },
+    "hm08-mh_system_poses_CC0.zip": {
+      "descr": "The original makehuman poses",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-mh_system_poses_CC0.zip",
+      "base": "hm08",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/system_pose-demo.png",
+      "type": "poses",
+      "size": 0.63
+    },
+    "legacy-fantasy_eyes_CC0.zip": {
+      "descr": "Legacy Fantasy eye materials for makehuman software models",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/legacy-fantasy_eyes_CC0.zip",
+      "base": "hm08",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/fantasy_eyes_demo.png",
+      "type": "eyes",
+      "size": 33.1
     }
   }
 }
