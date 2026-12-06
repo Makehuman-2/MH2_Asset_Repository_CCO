@@ -257,7 +257,7 @@
       "size": 24.2
     },
     "hm08-mh_system_poses_CC0.zip": {
-      "descr": "The original makehuman poses",
+      "descr": "The original makehuman poses updated to modern standards and fixed for errors",
       "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-mh_system_poses_CC0.zip",
       "base": "hm08",
       "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/system_pose-demo.png",
@@ -271,6 +271,46 @@
       "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/fantasy_eyes_demo.png",
       "type": "eyes",
       "size": 33.1
+    },
+    "legacy-realistic_eyes_CC0.zip": {
+      "descr": "Legacy Realistic *ish eye materials for makehuman software models",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/legacy-realistic_eyes_CC0.zip",
+      "base": "hm08",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/realistic_eyes_demo.png",
+      "type": "eyes",
+      "size": 12.7
+    },
+    "legacy-sitting_poses_CC0.zip": {
+      "descr": "Legacy poses for Sitting CC0",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/legacy-sitting_poses_CC0.zip",
+      "base": "hm08",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/CC0_sitting_poses_demo.png",
+      "type": "poses",
+      "size": 0.78
+    },
+    "legacy-model_fashion_poses_CC0.zip": {
+      "descr": "Legacy poses for modelling and fashion CC0",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/legacy-model_fashion_poses_CC0.zip",
+      "base": "hm08",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/fashion_poses_demo.png",
+      "type": "poses",
+      "size": 0.48
+    },
+    "legacy-Athletic_Pose_pk1_CC0.zip": {
+      "descr": "Legacy poses for athletic and gymnastic etc. all in CC0",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/legacy-Athletic_Pose_pk1_CC0.zip",
+      "base": "hm08",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/cc0athletic_poses_demo.png",
+      "type": "poses",
+      "size": 1.19
+    },
+    "legacy-dresses_pk1_CC0.zip": {
+      "descr": "Legacy pack of dresses for female makehuman software family models",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/legacy-dresses_pk1_CC0.zip",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/cc0dresspack_demo.png",
+      "base": "hm08",
+      "type": "clothes",
+      "size": 66.8
     }
   }
 }
