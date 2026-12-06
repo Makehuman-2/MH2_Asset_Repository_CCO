@@ -35,3 +35,7 @@ A repository of Makehuman Community and official Assets. This shall serve as a l
 - legacy Industry Standard Poses CC0
 - The Cat Eye collection CC0
 - legacy bth football set CC0
+- legacy Industry standard poses CC0
+- legacy cat eye materials pack CC0
+- hm08-system poses CC0
+- legacy fantasy eye pack CC0
