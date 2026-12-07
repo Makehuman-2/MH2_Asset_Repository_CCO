@@ -311,6 +311,14 @@
       "base": "hm08",
       "type": "clothes",
       "size": 66.8
+    },
+    "hm08-mh_system_expressions_CC0.zip": {
+      "descr": "The original makehuman expressions checked for errors/fixed",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-mh_system_expressions_CC0.zip",
+      "base": "hm08",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/mhsys_expressions_demo.png",
+      "type": "expressions",
+      "size": 1.16
     }
   }
 }
