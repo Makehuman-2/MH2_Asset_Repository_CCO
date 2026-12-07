@@ -44,3 +44,4 @@ A repository of Makehuman Community and official Assets. This shall serve as a l
 - legacy dress pack 1 CC0
 - legacy fashion poses CC0
 - legacy athletic poses CC0
+- hm08 expressions pack
