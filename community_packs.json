@@ -319,6 +319,14 @@
       "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/mhsys_expressions_demo.png",
       "type": "expressions",
       "size": 1.16
+    },
+    "hm08-superhero_poses_CC0.zip": {
+      "descr": "A collection of super hero poses for both genders made by the community",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-superhero_poses_CC0.zip",
+      "base": "hm08",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/superhero_pose_demo.png",
+      "type": "poses",
+      "size": 0.38
     }
   }
 }
