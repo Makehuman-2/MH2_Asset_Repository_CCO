@@ -45,3 +45,7 @@ A repository of Makehuman Community and official Assets. This shall serve as a l
 - legacy fashion poses CC0
 - legacy athletic poses CC0
 - hm08 expressions pack
+- hm08 bth football set CC0 updated with pbr basic mats
+- hm08-cat eyes collection CC0 updated to pbr
+- hm08 Athletic pose kit updated to modern standards and fixed
+- 
