@@ -351,6 +351,38 @@
       "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/cc0athletic_poses_demo.png",
       "type": "poses",
       "size": 1.13
+    },
+    "hm08-fantasy_eyes_CC0.zip": {
+      "descr": "Legacy Fantasy eye materials for makehuman software models. Upgraded to Pbr and checked for errors/fixed",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-fantasy_eyes_CC0.zip",
+      "base": "hm08",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/fantasy_eyes_demo.png",
+      "type": "eyes",
+      "size": 31.7
+    },
+    "hm08-industry_standard_poses_CC0.zip": {
+      "descr": "legacy version Industry standard poses such as a and t pose-checked for errors and cleaned",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-industry_standard_poses_CC0.zip",
+      "base": "hm08",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/industry_poses_demo.png",
+      "type": "poses",
+      "size": 0.17
+    },
+    "hm08-litspheres_CC0.zip": {
+      "descr": "The original litspheres for material setup phong etc in legacy MH1, they may still prove useful to some. Now checked for errors and cleaned",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08_litspheres_CC0.zip",
+      "base": "common",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/lits_demo.png",
+      "type": "texture",
+      "size": 0.97
+    },
+    "hm08-MH1_and_2_rigs_CC0.zip": {
+      "descr": "A bundle of skeletal rigs from the MH1 and 2 community. Heavily repaired and cleaned up",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-MH1_and_2_rigs_CC0.zip",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/rigs_demo.png",
+      "base": "hm08",
+      "type": "rigs",   
+      "size": 1.56 
     }
   }
 }
