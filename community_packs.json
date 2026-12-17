@@ -383,6 +383,30 @@
       "base": "hm08",
       "type": "rigs",   
       "size": 1.56 
+    },
+    "hm08-dresses_pk1_CC0.zip": {
+      "descr": "Legacy pack of dresses for female makehuman software family models updated to pbr and checked for errors and missing items",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-dresses_pk1_CC0.zip",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/cc0dresspack_demo.png",
+      "base": "hm08",
+      "type": "clothes",
+      "size": 67.4
+    },
+    "hm08-sitting_poses_CC0.zip": {
+      "descr": "Legacy poses for Sitting CC0 updated to modern standards",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-sitting_poses_CC0.zip",
+      "base": "hm08",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/CC0_sitting_poses_demo.png",
+      "type": "poses",
+      "size": 0.65
+    },
+    "hm08-model_fashion_poses_CC0.zip": {
+      "descr": "Legacy poses for modelling and fashion CC0 updated to modern standards",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-model_fashion_poses_CC0.zip",
+      "base": "hm08",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/fashion_poses_demo.png",
+      "type": "poses",
+      "size": 0.46
     }
   }
 }
