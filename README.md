@@ -52,3 +52,5 @@ A repository of Makehuman Community and official Assets. This shall serve as a l
 - hm08 Athletic pose kit updated to modern standards and fixed
 - hm08 MH1 and MH2 Rigs CC0-fixed, cleaned and updated to modern standards
 - hm08 fantasy eye kit CC0 updated to pbr.
+- hm08 realistc eye kit CC0 updated to pbr.
+- legacy CC0 undergarments pack.
