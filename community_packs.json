@@ -407,6 +407,22 @@
       "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/fashion_poses_demo.png",
       "type": "poses",
       "size": 0.46
+    },
+    "hm08-realistic_eyes_CC0.zip": {
+      "descr": "Legacy Realistic *ish eye materials for makehuman software models updated to PBR",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-realistic_eyes_CC0.zip",
+      "base": "hm08",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/realistic_eyes_demo.png",
+      "type": "eyes",
+      "size": 10.5
+    },
+    "legacy-undergarments_pack_CC0.zip": {
+      "descr": "Legacy pack of dresses for female makehuman software family models updated to pbr and checked for errors and missing items",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/legacy-undergarments_pack_CC0.zip",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/underwearcc0_demo.png",
+      "base": "hm08",
+      "type": "clothes",
+      "size": 138.0
     }
   }
 }
