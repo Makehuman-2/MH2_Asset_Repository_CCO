@@ -170,7 +170,7 @@
     },
     "legacy-Glasses_CC0_pk1.zip": {
       "descr": "Makehuman legacy Glasses CC0 pack 1",
-      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/legacy-Glasses_CC0._pk1.zip",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/legacy-Glasses_CC0_pk1.zip",
       "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/cc0glasses_demo.png",
       "base": "hm08",
       "type": "clothes",
@@ -186,7 +186,7 @@
     },
     "hm08-Glasses_CC0_pk1.zip": {
       "descr": "Makehuman legacy Glasses CC0 pack 1 updated to PBR materials and checked for errors",
-      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-Glasses_CC0._pk1.zip",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-Glasses_CC0_pk1.zip",
       "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/cc0glasses_demo.png",
       "base": "hm08",
       "type": "clothes",
@@ -417,7 +417,7 @@
       "size": 10.5
     },
     "legacy-undergarments_pack_CC0.zip": {
-      "descr": "Legacy pack of dresses for female makehuman software family models updated to pbr and checked for errors and missing items",
+      "descr": "Legacy pack of undergarments for makehuman software family models",
       "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/legacy-undergarments_pack_CC0.zip",
       "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/underwearcc0_demo.png",
       "base": "hm08",
