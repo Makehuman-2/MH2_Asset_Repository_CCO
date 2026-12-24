@@ -423,6 +423,30 @@
       "base": "hm08",
       "type": "clothes",
       "size": 138.0
+    },
+    "legacy-cat_eyes_collection.zip": {
+      "descr": "Legacy Cat Eyes collection",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/legacy-cat_eyes_collection.zip",
+      "base": "hm08",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/cat_eyes_demo.png",
+      "type": "eyes",
+      "size": 24.2
+    },
+    "hm08-cat_eyes_collection.zip": {
+      "descr": "Legacy Cat Eyes collection updated to pbr, cleaned and checked for errors",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/hm08-cat_eyes_collection.zip",
+      "base": "hm08",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/cat_eyes_demo.png",
+      "type": "eyes",
+      "size": 24.7
+          },
+    "legacy-Glasses_CC0._pk1.zip": {
+      "descr": "Legacy pack of eye glasses assets accessories",
+      "url": "Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/legacy-Glasses_CC0._pk1.zip",
+      "thumb": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/blob/main/resource/cc0glasses_demo.png",
+      "base": "hm08",
+      "type": "clothes",
+      "size": 21.7
     }
   }
 }
