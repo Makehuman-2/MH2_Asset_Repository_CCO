@@ -54,3 +54,6 @@ A repository of Makehuman Community and official Assets. This shall serve as a l
 - hm08 fantasy eye kit CC0 updated to pbr.
 - hm08 realistc eye kit CC0 updated to pbr.
 - legacy CC0 undergarments pack.
+- legacy genitals pack CC0
+- legacy Weapons pack CC0
+- legacy costume kit 1 CC0
